@@ -257,7 +257,13 @@ p{
     color: white
 }
 
-.contact p{
+.contact .content {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    padding: 40px 30px;
+}
+
+.contact .content p{
     max-width: 650px;
     margin: 15px auto 25px;
     opacity: .8
